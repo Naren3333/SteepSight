@@ -1,0 +1,22 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Python
+analytics/.venv/
+analytics/__pycache__/
+analytics/app/__pycache__/
+analytics/.pytest_cache/
+
+# .NET
+api/bin/
+api/obj/
+
+# App data
+data/uploads/
+data/datasets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+

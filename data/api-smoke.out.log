@@ -1,0 +1,69 @@
+Building...
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5188
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\Users\Naren\Documents\PROJECTSS\SteepSight\api
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5188/health - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /health'
+info: System.Net.Http.HttpClient.AnalyticsClient.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:8011/health
+info: System.Net.Http.HttpClient.AnalyticsClient.ClientHandler[100]
+      Sending HTTP request GET http://localhost:8011/health
+info: System.Net.Http.HttpClient.AnalyticsClient.ClientHandler[101]
+      Received HTTP response headers after 2220.8753ms - 200
+info: System.Net.Http.HttpClient.AnalyticsClient.LogicalHandler[101]
+      End processing HTTP request after 2258.5604ms - 200
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+      Setting HTTP status code 200.
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+      Writing value of type '<>f__AnonymousType1`2' as Json.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /health'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5188/health - 200 - application/json;+charset=utf-8 2676.1407ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5188/api/datasets/upload - multipart/form-data;+boundary=------------------------yYyYd0MtiCEJcq2PYRN6PP 385
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: POST /api/datasets/upload'
+info: System.Net.Http.HttpClient.AnalyticsClient.LogicalHandler[100]
+      Start processing HTTP request POST http://localhost:8011/datasets/profile
+info: System.Net.Http.HttpClient.AnalyticsClient.ClientHandler[100]
+      Sending HTTP request POST http://localhost:8011/datasets/profile
+info: System.Net.Http.HttpClient.AnalyticsClient.ClientHandler[101]
+      Received HTTP response headers after 124.5259ms - 200
+info: System.Net.Http.HttpClient.AnalyticsClient.LogicalHandler[101]
+      End processing HTTP request after 125.8922ms - 200
+info: Microsoft.AspNetCore.Http.Result.CreatedResult[1]
+      Setting HTTP status code 201.
+info: Microsoft.AspNetCore.Http.Result.CreatedResult[3]
+      Writing value of type 'DatasetRecord' as Json.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: POST /api/datasets/upload'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5188/api/datasets/upload - 201 - application/json;+charset=utf-8 295.9293ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5188/api/datasets/6429fb4381094ce785499fb970733dd3/analysis - application/json 190
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: POST /api/datasets/{id}/analysis'
+info: System.Net.Http.HttpClient.AnalyticsClient.LogicalHandler[100]
+      Start processing HTTP request POST http://localhost:8011/datasets/analyze
+info: System.Net.Http.HttpClient.AnalyticsClient.ClientHandler[100]
+      Sending HTTP request POST http://localhost:8011/datasets/analyze
+info: System.Net.Http.HttpClient.AnalyticsClient.ClientHandler[101]
+      Received HTTP response headers after 54.3829ms - 200
+info: System.Net.Http.HttpClient.AnalyticsClient.LogicalHandler[101]
+      End processing HTTP request after 54.696ms - 200
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+      Setting HTTP status code 200.
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+      Writing value of type 'AnalysisResult' as Json.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: POST /api/datasets/{id}/analysis'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5188/api/datasets/6429fb4381094ce785499fb970733dd3/analysis - 200 - application/json;+charset=utf-8 156.8741ms

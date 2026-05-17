@@ -1,0 +1,8 @@
+INFO:     Started server process [15824]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8011 (Press CTRL+C to quit)
+C:\Users\Naren\Documents\PROJECTSS\SteepSight\analytics\steepsight_analytics\main.py:198: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  parsed_dates = pd.to_datetime(non_null, errors="coerce")
+C:\Users\Naren\Documents\PROJECTSS\SteepSight\analytics\steepsight_analytics\main.py:198: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  parsed_dates = pd.to_datetime(non_null, errors="coerce")

@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+html {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  position: relative;
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(1100px 700px at -8% -12%, rgba(201, 118, 48, 0.18), transparent 56%),
+    radial-gradient(980px 680px at 106% 4%, rgba(105, 127, 161, 0.2), transparent 58%),
+    radial-gradient(820px 560px at 52% 115%, rgba(182, 141, 85, 0.12), transparent 62%),
+    linear-gradient(165deg, #121419 0%, #171a20 44%, #14171d 100%);
+  color: #ffffe3;
+  font-family: 'DM Sans', 'Trebuchet MS', sans-serif;
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  inset: -20%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+body::before {
+  background:
+    radial-gradient(circle at 20% 34%, rgba(227, 146, 60, 0.1), transparent 28%),
+    radial-gradient(circle at 78% 18%, rgba(109, 133, 170, 0.13), transparent 32%),
+    radial-gradient(circle at 72% 78%, rgba(198, 152, 89, 0.08), transparent 31%);
+  filter: blur(14px);
+  animation: ambientFloat 24s ease-in-out infinite alternate;
+}
+
+body::after {
+  background-image: linear-gradient(
+    rgba(255, 255, 255, 0.015) 1px,
+    transparent 1px
+  );
+  background-size: 100% 42px;
+  opacity: 0.32;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@keyframes ambientFloat {
+  0% {
+    transform: translate3d(-1.5%, -1%, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(2%, 1.5%, 0) scale(1.04);
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(203, 203, 203, 0.18); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(203, 203, 203, 0.28); }
